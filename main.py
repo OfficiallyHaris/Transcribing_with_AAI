@@ -8,7 +8,7 @@ headers = {"authorization": ""}
 audio_file = "https://drive.google.com/"
 
 
-#to-do: customaisable paramaters 
+
 def submit(job_data):
     r = requests.post(base_url, headers=headers, json=job_data)
     if r.status_code != 200:
@@ -47,7 +47,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-##setting up jobs - running multiple at the same time 
-##combining the results of the jobs? 
 
-##running on multiple audio files
